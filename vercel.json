@@ -1,0 +1,8 @@
+{
+  "version": 2,
+  "routes": [
+    { "src": "/download", "dest": "/api/download" },
+    { "src": "/dl", "dest": "/api/download" },
+    { "src": "/video", "dest": "/api/download" }
+  ]
+}

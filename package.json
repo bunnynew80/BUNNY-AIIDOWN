@@ -1,0 +1,8 @@
+{
+  "name": "all-social-downloader-api",
+  "version": "1.0.0",
+  "description": "All Social Media Video Downloader API by Codex-Bunny",
+  "scripts": {
+    "start": "node index.js"
+  }
+}
